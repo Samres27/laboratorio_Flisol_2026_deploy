@@ -45,7 +45,8 @@ Todos los laboratorios corren localmente. Asegúrate de tener acceso a los sigui
 ##  Cómo empezar
 
 1.  Asegúrate de que el **Docker Compose** esté corriendo correctamente.
-```docker compose up
+```
+docker compose up
 ```
 2.  Accede al **Mail Server (Puerto 1000)**; será tu herramienta principal para ver qué ocurre en el "mundo exterior" de las apps.
 3.  Explora cada sitio web buscando vectores de entrada.
